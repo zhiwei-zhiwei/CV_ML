@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+yolov8n.pt
+.ruff_cache/
+.DS_Store

@@ -1,0 +1,7 @@
+# Core and tooling dependencies for CV_ML
+# Install torch family separately because Apple Silicon wheels are hosted on the PyTorch index.
+opencv-python>=4.12.0
+ultralytics>=8.3.202
+pytest>=8.4.2
+black>=25.9.0
+ruff>=0.13.1

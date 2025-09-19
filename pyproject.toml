@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cv-ml"
+version = "0.1.0"
+description = "Camera-based object detection app using YOLOv8 on Apple Silicon."
+readme = "README.md"
+authors = [{ name = "CV_ML Maintainers" }]
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "torchvision",
+    "torchaudio",
+    "opencv-python",
+    "ultralytics",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ruff",
+]
+
+[project.scripts]
+cv-ml = "cv_ml.app:run"
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+select = ["E", "F", "B", "I"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]

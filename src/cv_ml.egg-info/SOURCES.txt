@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/cv_ml/__init__.py
+src/cv_ml/app.py
+src/cv_ml/camera.py
+src/cv_ml/detector.py
+src/cv_ml/draw.py
+src/cv_ml.egg-info/PKG-INFO
+src/cv_ml.egg-info/SOURCES.txt
+src/cv_ml.egg-info/dependency_links.txt
+src/cv_ml.egg-info/entry_points.txt
+src/cv_ml.egg-info/requires.txt
+src/cv_ml.egg-info/top_level.txt
+tests/test_camera.py
+tests/test_detector.py
+tests/test_integration.py
